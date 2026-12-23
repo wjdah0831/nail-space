@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wjdah0831.github.io/nail-space/sitemap.xml
