@@ -483,8 +483,25 @@
       border-radius: var(--radius);
       padding: 20px;
     }
+    .designer-head {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+    .designer-photo {
+      width: 88px;
+      height: 88px;
+      flex: 0 0 88px;
+      border-radius: 16px;
+      object-fit: cover;
+      object-position: center top;
+      border: 1px solid var(--line);
+      background: var(--surface-soft);
+    }
     .designer h3 { margin: 0 0 2px; font-size: 18px; font-weight: 700; }
     .designer .role { font-size: 13px; color: var(--accent-dark); font-weight: 700; margin-bottom: 10px; }
+    .designer-head .role { margin-bottom: 0; }
     .designer ul { margin: 0 0 12px; padding-left: 18px; color: var(--muted); font-size: 14.5px; }
     .designer li { margin-bottom: 4px; }
     .designer .stat { font-size: 13.5px; color: var(--ink); font-weight: 600; margin-bottom: 12px; }
@@ -835,8 +852,13 @@
 
       <div class="designers">
         <article class="designer">
-          <h3>김인수 원장</h3>
-          <div class="role">염색·컬러 전문 · '닥터고져스'</div>
+          <div class="designer-head">
+            <img class="designer-photo" src="designer-kim.jpg" alt="헬로헤어고져스 김인수 원장 프로필" width="88" height="88" loading="lazy" decoding="async">
+            <div>
+              <h3>김인수 원장</h3>
+              <div class="role">염색·컬러 전문 · '닥터고져스'</div>
+            </div>
+          </div>
           <ul>
             <li>도서 《헤어컬러스킬업》 저자</li>
             <li>살롱 현장 밀착형 원장 대상 전문 컬러 교육 다수</li>
@@ -849,8 +871,13 @@
         </article>
 
         <article class="designer">
-          <h3>하늘 실장</h3>
-          <div class="role">여성컷·펌 전문</div>
+          <div class="designer-head">
+            <img class="designer-photo" src="designer-sky.jpg" alt="헬로헤어고져스 하늘 실장 프로필" width="88" height="88" loading="lazy" decoding="async">
+            <div>
+              <h3>하늘 실장</h3>
+              <div class="role">여성컷·펌 전문</div>
+            </div>
+          </div>
           <ul>
             <li>청담애브뉴 준오헤어에서 다년간 근무하며 쌓은 노하우</li>
             <li>열펌 · C컬펌 · S컬펌 · 아이롱펌</li>
